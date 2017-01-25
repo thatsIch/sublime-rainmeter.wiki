@@ -1,5 +1,3 @@
-# Syntax Highlighting
-
 Syntax highlighting is turned on by default for files with the .ini and .inc
 extensions. It works best with the included color schemes, although other
 color schemes might work, too. See [Selecting Your Color
