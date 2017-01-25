@@ -1,6 +1,6 @@
 # Using Package Control
 
-The easiest way to install is via [Package Control][3]. If you don't have it
+The easiest way to install is via [Package Control](https://packagecontrol.io/). If you don't have it
 installed yet, I highly recommend it. Package Control will manage your
 packages and update them automatically.
 
